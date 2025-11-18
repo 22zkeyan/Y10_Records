@@ -67,6 +67,37 @@
 
             Console.WriteLine($"{OMAM.title} has {OMAM.pages} pages");
         }
+
+        struct Dog
+        {
+            public double height;
+            public double weight;
+            public string name;
+            public string fur_col;
+            public int age;
+            public string breed;
+
+            public Dog(double height_given, double weight_given, string name_given, string fur_col_given, int age_given, string breed_given)
+            {
+                height = height_given;
+                weight = weight_given;
+                name = name_given;
+                fur_col = fur_col_given;
+                age = age_given;
+                breed = breed_given;
+            }
+        }
+        struct MenuItem
+        {
+            public string name;
+            public string desc;
+            public double price;
+            public string[] ingredients;
+        }
+        static void Worksheet()
+        {
+
+        }
         static void Main(string[] args)
         {
             Records();
