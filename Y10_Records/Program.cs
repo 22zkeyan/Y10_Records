@@ -27,10 +27,49 @@
             Book HP = new Book("Harry Potter and the Philosopher's Stone", "J. K. Rowling", "Fantasy", 223, false);
             Book GB = new Book("Ghost Boys", "Jewell Parker Rhodes", "Historical Fiction", 224, false);
             Book MD = new Book("Moby-Dick", "Herman Melville", "Adventure", 720, true);
+            Book UsersBook; //initialise a blank record
+
+            //giving the blank record data
+            Console.WriteLine("What be-eth the title of-eth thine booke?");
+            UsersBook.title = Console.ReadLine()!;
+            Console.WriteLine("Who be-eth the author of-eth thine booke?");
+            UsersBook.author = Console.ReadLine()!;
+            Console.WriteLine("What be-eth the genre of-eth thine booke?");
+            UsersBook.genre = Console.ReadLine()!;
+            Console.WriteLine("What be-eth the number of pages of-eth thine booke?");
+            UsersBook.pages = Convert.ToInt32(Console.ReadLine()!);
+            Console.WriteLine("What be-eth the availability of-eth thine booke?");
+            if (Console.ReadLine()! == "Yes")
+            {
+                UsersBook.book_available = true;
+            }
+            else
+            {
+                UsersBook.book_available = false;
+            }
+
+            Book[] librarby = { OMAM, HP, GB, MD, UsersBook }; //creates an array of data type Book, with all the other records
+            //the below is the same thing as the above, but the above is better
+            Book[] librarby2 = new Book[5];
+            librarby2[0] = OMAM;
+            librarby2[1] = HP;
+            librarby2[2] = GB;
+            librarby2[3] = MD;
+            librarby2[4] = UsersBook;
+
+            librarby2[4].title = Console.ReadLine()!; //another way of assigning data to an attribute    
+
+            foreach (Book b in librarby)
+            {
+                Console.WriteLine(b.title);
+            }
+
+
+            Console.WriteLine($"{OMAM.title} has {OMAM.pages} pages");
         }
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Records();
         }
     }
 }
