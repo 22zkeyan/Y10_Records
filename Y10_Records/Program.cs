@@ -94,9 +94,29 @@
             public double price;
             public string[] ingredients;
         }
+        struct Spaceships
+        {
+            public string name;
+            public double speed;
+            public double fuel_cap;
+            public int members;
+
+            public Spaceships(string name_given, double speed_given, double fuel_cap_given, int members)
+            {
+                name = name_given;
+                speed = speed_given;
+                fuel_cap = fuel_cap_given;
+
+            }
+        }
         static void Worksheet()
         {
-
+            //Task 2
+            Dog[] doog = new Dog[4];
+            //for (int i = 0; i < doog.Length; i++)
+            //{
+            //    doog[i] = 
+            //}
         }
         static void Main(string[] args)
         {
